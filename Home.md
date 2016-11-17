@@ -31,5 +31,5 @@ The "dummy" function reacts delegates the output of a message by the WebViewCont
 Links:
 * [WKWebView](http://nshipster.com/wkwebkit/), by Matt Thompson on [NSHipster](http://nshipster.com)
 * [A Look at the WebKit Framework in iOS 8](http://www.appcoda.com/webkit-framework-intro/), by Joyce Echessa at [appcoda](http://www.appcoda.com)
-* [WKWEBVIEW - slice of Safari in your app], by Shrutic at [Swiftgazelle](http://swiftgazelle.com) (A Swift engineer's diary)
+* [WKWEBVIEW - slice of Safari in your app](http://swiftgazelle.com/2015/08/wkwebview-slice-of-safari-in-your-app/), by Shrutic at [Swiftgazelle](http://swiftgazelle.com) (A Swift engineer's diary)
 * [Creating a simple browser with WKWebView](https://www.hackingwithswift.com/read/4/2/creating-a-simple-browser-with-wkwebview), by Paul Hudson at [hackingwithswift](https://www.hackingwithswift.com)
