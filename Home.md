@@ -8,6 +8,8 @@ The methods of the WKNavigationDelegate protocol help you implement custom behav
 
 The WKUIDelegate class provides methods for presenting native user interface elements on behalf of a webpage.
 
+WKWebView doesn't open links with target="_blank". Specific coding is required to handle this use case.
+
 
 
 
