@@ -22,11 +22,9 @@ by using the following methods:
 * output
 * openSafari
 * react
+* 8 optional delegate functions (webView) related to WKNavigationDelegate and WKUIDelegate.
 
-
-
-
-A "dummy" 
+The "dummy" function reacts delegates the output of a message by the WebViewController class to the ViewController class. This is purely done as a showcase. It's not possible to use a backward output delegate process inside the webView delegate methods. Therefore Notifications are used in these cases.
 
 Links:
 * [WKWebView](http://nshipster.com/wkwebkit/), by Matt Thompson on [NSHipster](http://nshipster.com)
