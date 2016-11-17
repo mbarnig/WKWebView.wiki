@@ -33,3 +33,4 @@ Links:
 * [A Look at the WebKit Framework in iOS 8](http://www.appcoda.com/webkit-framework-intro/), by Joyce Echessa at [appcoda](http://www.appcoda.com)
 * [WKWEBVIEW - slice of Safari in your app](http://swiftgazelle.com/2015/08/wkwebview-slice-of-safari-in-your-app/), by Shrutic at [Swiftgazelle](http://swiftgazelle.com) (A Swift engineer's diary)
 * [Creating a simple browser with WKWebView](https://www.hackingwithswift.com/read/4/2/creating-a-simple-browser-with-wkwebview), by Paul Hudson at [hackingwithswift](https://www.hackingwithswift.com)
+* [Complete Guide to Implementing WKWebView](http://samwize.com/2016/06/08/complete-guide-to-implementing-wkwebview/) by Junda Ong aka [samwize]http://samwize.com)
