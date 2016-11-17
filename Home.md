@@ -10,8 +10,23 @@ The WKUIDelegate class provides methods for presenting native user interface ele
 
 WKWebView doesn't open links with target="_blank". Specific coding is required to handle this use case.
 
+This demo app uses the following swift files:
+
+* AppDelegate.swift
+* ViewController.swift
+* WebViewController.swift
+
+The ViewController class handles at ScrollTextView to display information messages about the web loading process. An embedded container view refers to the WebViewController class that handles the WKWebView object 
+by using the following methods:
+* viewDidLoad
+* output
+* openSafari
+* react
 
 
+
+
+A "dummy" 
 
 Links:
 * [WKWebView](http://nshipster.com/wkwebkit/), by Matt Thompson on [NSHipster](http://nshipster.com)
