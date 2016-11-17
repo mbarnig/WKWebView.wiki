@@ -9,4 +9,8 @@ The methods of the WKNavigationDelegate protocol help you implement custom behav
 The WKUIDelegate class provides methods for presenting native user interface elements on behalf of a webpage.
 
 
+
+
 Links:
+* [WKWebView](http://nshipster.com/wkwebkit/), by Matt Thompson on [NSHipster](http://nshipster.com)
+* [A Look at the WebKit Framework in iOS 8](http://www.appcoda.com/webkit-framework-intro/, by Joyce Echessa at [appcoda](http://www.appcoda.com)
