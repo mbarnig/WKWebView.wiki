@@ -2,6 +2,8 @@ Welcome to the WKWebView wiki which is destinated to developers!
 
 A [WKWebView object](https://developer.apple.com/reference/webkit/wkwebview) displays interactive web content. To do so, create such an object, set it as view and send it a request to load web content.
 
+WKWebView is a subclass of the [WebKit framework](https://developer.apple.com/reference/webkit) that displays web content in windows. The framework implements browser features such as following user-activated links, managing a back-forward list, and managing a history of recently visited pages.
+
 WKWebView has two delegates: [WKNavigationDelegate](https://developer.apple.com/reference/webkit/wknavigationdelegate) and [WKUIDelegate](https://developer.apple.com/reference/webkit/wkuidelegate).
 
 The methods of the WKNavigationDelegate protocol help you implement custom behaviors that are triggered during a web view's process of accepting, loading, and completing a navigation request.
